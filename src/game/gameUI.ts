@@ -6,10 +6,7 @@ import {
 	handleGuess,
 	incorrectGuessCount,
 } from "./gameState";
-import { hangmanParts } from "./hangmanParts";
 import type { QuestionType } from "./types";
-
-console.log(hangmanParts);
 
 export function renderGameUI() {
 	setDomTree();
