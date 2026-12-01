@@ -1,0 +1,494 @@
+{
+	"questions": [
+		{
+			"id": 1,
+			"word": "volcano",
+			"hint": "Erupts with molten rock"
+		},
+		{
+			"id": 2,
+			"word": "giraffe",
+			"hint": "Tallest land animal with a long neck"
+		},
+		{
+			"id": 3,
+			"word": "compass",
+			"hint": "Navigational tool pointing north"
+		},
+		{
+			"id": 4,
+			"word": "tornado",
+			"hint": "Violent spinning storm"
+		},
+		{
+			"id": 5,
+			"word": "glacier",
+			"hint": "Slow-moving mass of ice"
+		},
+		{
+			"id": 6,
+			"word": "penguin",
+			"hint": "Flightless bird of the Antarctic"
+		},
+		{
+			"id": 7,
+			"word": "pyramid",
+			"hint": "Ancient Egyptian tomb structure"
+		},
+		{
+			"id": 8,
+			"word": "saxophone",
+			"hint": "Jazz instrument with a curved shape"
+		},
+		{
+			"id": 9,
+			"word": "monarch",
+			"hint": "Type of butterfly or a king"
+		},
+		{
+			"id": 10,
+			"word": "cathedral",
+			"hint": "Large, ornate church"
+		},
+		{
+			"id": 11,
+			"word": "lantern",
+			"hint": "Portable light source"
+		},
+		{
+			"id": 12,
+			"word": "dolphin",
+			"hint": "Intelligent marine mammal"
+		},
+		{
+			"id": 13,
+			"word": "bicycle",
+			"hint": "Two-wheeled pedal vehicle"
+		},
+		{
+			"id": 14,
+			"word": "telescope",
+			"hint": "Tool for viewing distant stars"
+		},
+		{
+			"id": 15,
+			"word": "cactus",
+			"hint": "Spiky desert plant"
+		},
+		{
+			"id": 16,
+			"word": "eclipse",
+			"hint": "When the moon blocks the sun"
+		},
+		{
+			"id": 17,
+			"word": "kangaroo",
+			"hint": "Australian marsupial that hops"
+		},
+		{
+			"id": 18,
+			"word": "umbrella",
+			"hint": "Protects from rain"
+		},
+		{
+			"id": 19,
+			"word": "skeleton",
+			"hint": "Framework of bones"
+		},
+		{
+			"id": 20,
+			"word": "microscope",
+			"hint": "Magnifies tiny objects"
+		},
+		{
+			"id": 21,
+			"word": "rattlesnake",
+			"hint": "Venomous snake with a noisy tail"
+		},
+		{
+			"id": 22,
+			"word": "lighthouse",
+			"hint": "Guides ships with a beacon"
+		},
+		{
+			"id": 23,
+			"word": "accordion",
+			"hint": "Bellows-driven musical instrument"
+		},
+		{
+			"id": 24,
+			"word": "elephant",
+			"hint": "Largest land animal with a trunk"
+		},
+		{
+			"id": 25,
+			"word": "hurricane",
+			"hint": "Powerful tropical storm"
+		},
+		{
+			"id": 26,
+			"word": "parachute",
+			"hint": "Slows descent from the sky"
+		},
+		{
+			"id": 27,
+			"word": "crocodile",
+			"hint": "Large reptile with powerful jaws"
+		},
+		{
+			"id": 28,
+			"word": "windmill",
+			"hint": "Uses blades to harness wind"
+		},
+		{
+			"id": 29,
+			"word": "xylophone",
+			"hint": "Percussion instrument with wooden bars"
+		},
+		{
+			"id": 30,
+			"word": "fireworks",
+			"hint": "Explosive displays in the sky"
+		},
+		{
+			"id": 31,
+			"word": "scorpion",
+			"hint": "Arachnid with a stinging tail"
+		},
+		{
+			"id": 32,
+			"word": "submarine",
+			"hint": "Vessel that travels underwater"
+		},
+		{
+			"id": 33,
+			"word": "jellyfish",
+			"hint": "Gelatinous sea creature with tentacles"
+		},
+		{
+			"id": 34,
+			"word": "binoculars",
+			"hint": "Tool for seeing far distances"
+		},
+		{
+			"id": 35,
+			"word": "cheetah",
+			"hint": "Fastest land animal"
+		},
+		{
+			"id": 36,
+			"word": "calendar",
+			"hint": "Tracks days and months"
+		},
+		{
+			"id": 37,
+			"word": "igloo",
+			"hint": "Domed snow house"
+		},
+		{
+			"id": 38,
+			"word": "waterfall",
+			"hint": "Cascading stream over a cliff"
+		},
+		{
+			"id": 39,
+			"word": "magnet",
+			"hint": "Attracts metal objects"
+		},
+		{
+			"id": 40,
+			"word": "octopus",
+			"hint": "Sea creature with eight arms"
+		},
+		{
+			"id": 41,
+			"word": "stethoscope",
+			"hint": "Doctor’s tool for hearing heartbeats"
+		},
+		{
+			"id": 42,
+			"word": "chameleon",
+			"hint": "Lizard that changes color"
+		},
+		{
+			"id": 43,
+			"word": "carousel",
+			"hint": "Spinning amusement ride"
+		},
+		{
+			"id": 44,
+			"word": "companion",
+			"hint": "A close friend or partner"
+		},
+		{
+			"id": 45,
+			"word": "flashlight",
+			"hint": "Handheld light source"
+		},
+		{
+			"id": 46,
+			"word": "rhinoceros",
+			"hint": "Large animal with a horn"
+		},
+		{
+			"id": 47,
+			"word": "helicopter",
+			"hint": "Aircraft with rotating blades"
+		},
+		{
+			"id": 48,
+			"word": "barometer",
+			"hint": "Measures atmospheric pressure"
+		},
+		{
+			"id": 49,
+			"word": "porcupine",
+			"hint": "Animal with sharp quills"
+		},
+		{
+			"id": 50,
+			"word": "fossil",
+			"hint": "Preserved remains of ancient life"
+		},
+		{
+			"id": 51,
+			"word": "trampoline",
+			"hint": "Bouncy surface for jumping"
+		},
+		{
+			"id": 52,
+			"word": "butterfly",
+			"hint": "Insect with colorful wings"
+		},
+		{
+			"id": 53,
+			"word": "avalanche",
+			"hint": "Rapid snow slide down a mountain"
+		},
+		{
+			"id": 54,
+			"word": "typewriter",
+			"hint": "Old-fashioned writing machine"
+		},
+		{
+			"id": 55,
+			"word": "harmonica",
+			"hint": "Small wind instrument played by mouth"
+		},
+		{
+			"id": 56,
+			"word": "treasure",
+			"hint": "Hidden valuable items"
+		},
+		{
+			"id": 57,
+			"word": "skyscraper",
+			"hint": "Very tall building"
+		},
+		{
+			"id": 58,
+			"word": "cannon",
+			"hint": "Large weapon that fires heavy balls"
+		},
+		{
+			"id": 59,
+			"word": "peacock",
+			"hint": "Bird with a vibrant tail"
+		},
+		{
+			"id": 60,
+			"word": "thermostat",
+			"hint": "Controls room temperature"
+		},
+		{
+			"id": 61,
+			"word": "meteor",
+			"hint": "Space rock that enters Earth’s atmosphere"
+		},
+		{
+			"id": 62,
+			"word": "banjo",
+			"hint": "Stringed instrument with a round body"
+		},
+		{
+			"id": 63,
+			"word": "orchid",
+			"hint": "Exotic flowering plant"
+		},
+		{
+			"id": 64,
+			"word": "gondola",
+			"hint": "Venetian canal boat"
+		},
+		{
+			"id": 65,
+			"word": "anemone",
+			"hint": "Colorful sea creature or flower"
+		},
+		{
+			"id": 66,
+			"word": "glider",
+			"hint": "Unpowered aircraft"
+		},
+		{
+			"id": 67,
+			"word": "tambourine",
+			"hint": "Percussion instrument with jingles"
+		},
+		{
+			"id": 68,
+			"word": "sundial",
+			"hint": "Tells time using shadows"
+		},
+		{
+			"id": 69,
+			"word": "coral",
+			"hint": "Marine structure built by tiny animals"
+		},
+		{
+			"id": 70,
+			"word": "zipper",
+			"hint": "Fastener with interlocking teeth"
+		},
+		{
+			"id": 71,
+			"word": "vulture",
+			"hint": "Scavenging bird of prey"
+		},
+		{
+			"id": 72,
+			"word": "aquarium",
+			"hint": "Tank for keeping fish"
+		},
+		{
+			"id": 73,
+			"word": "hammock",
+			"hint": "Swinging bed for relaxing"
+		},
+		{
+			"id": 74,
+			"word": "beacon",
+			"hint": "Signal light for guidance"
+		},
+		{
+			"id": 75,
+			"word": "crater",
+			"hint": "Bowl-shaped depression from impact"
+		},
+		{
+			"id": 76,
+			"word": "fountain",
+			"hint": "Decorative water feature"
+		},
+		{
+			"id": 77,
+			"word": "gargoyle",
+			"hint": "Grotesque statue on buildings"
+		},
+		{
+			"id": 78,
+			"word": "radiator",
+			"hint": "Heats a room"
+		},
+		{
+			"id": 79,
+			"word": "quicksand",
+			"hint": "Loose sand that traps objects"
+		},
+		{
+			"id": 80,
+			"word": "tangerine",
+			"hint": "Small, sweet citrus fruit"
+		},
+		{
+			"id": 81,
+			"word": "cavern",
+			"hint": "Large underground chamber"
+		},
+		{
+			"id": 82,
+			"word": "pendulum",
+			"hint": "Swinging weight in a clock"
+		},
+		{
+			"id": 83,
+			"word": "vineyard",
+			"hint": "Place where grapes are grown"
+		},
+		{
+			"id": 84,
+			"word": "seahorse",
+			"hint": "Tiny fish with a curled tail"
+		},
+		{
+			"id": 85,
+			"word": "pagoda",
+			"hint": "Tiered Asian temple"
+		},
+		{
+			"id": 86,
+			"word": "bamboo",
+			"hint": "Fast-growing woody grass"
+		},
+		{
+			"id": 87,
+			"word": "monument",
+			"hint": "Structure honoring an event or person"
+		},
+		{
+			"id": 88,
+			"word": "clarinet",
+			"hint": "Woodwind instrument with a single reed"
+		},
+		{
+			"id": 89,
+			"word": "armadillo",
+			"hint": "Animal with bony plates"
+		},
+		{
+			"id": 90,
+			"word": "pothole",
+			"hint": "Depression in the road"
+		},
+		{
+			"id": 91,
+			"word": "sunflower",
+			"hint": "Tall plant with a large yellow bloom"
+		},
+		{
+			"id": 92,
+			"word": "abacus",
+			"hint": "Ancient counting tool with beads"
+		},
+		{
+			"id": 93,
+			"word": "marathon",
+			"hint": "Long-distance running race"
+		},
+		{
+			"id": 94,
+			"word": "tapir",
+			"hint": "Animal with a short trunk"
+		},
+		{
+			"id": 95,
+			"word": "yogurt",
+			"hint": "Fermented dairy product"
+		},
+		{
+			"id": 96,
+			"word": "obelisk",
+			"hint": "Tall, four-sided stone pillar"
+		},
+		{
+			"id": 97,
+			"word": "nectar",
+			"hint": "Sweet liquid from flowers"
+		},
+		{
+			"id": 98,
+			"word": "kiosk",
+			"hint": "Small stand for selling goods"
+		}
+	]
+}
